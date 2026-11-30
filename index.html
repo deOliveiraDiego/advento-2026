@@ -124,7 +124,9 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
 .rodape{margin-top:26px;padding-top:14px;border-top:1px solid var(--fio);color:var(--tinta2);font-size:12.5px;line-height:1.5}
 .rodape p{margin:0 0 4px}
 
-@media(max-width:759px){.feito{margin-left:0}}
+@media(max-width:759px){.feito{margin-left:0}.quando span{display:block}.quando .sep{display:none}}
+.quando .sep{font-style:normal}
+.midia.v .capa .art{width:60%}
 @media(min-width:760px){
   .corpo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:start}
   .caminho{margin-top:4px}
@@ -316,17 +318,18 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
   }
   function abreDia(n) {
     vista = 'dia'; atual = n; const i = info(n), ep = EP[n];
-    $('data').textContent = i.rot + ' '; { const sp = document.createElement('span'); sp.textContent = '· dia ' + n + ' de 27'; $('data').append(sp); } $('ant').textContent = i.ant + '.'; $('leit').textContent = ''; i.leit.split(' · ').forEach((t, k) => { if (k) $('leit').append(' · '); const sp = document.createElement('span'); sp.textContent = t; $('leit').append(sp); });
+    $('data').textContent = i.rot + ' '; { const sp = document.createElement('span'); const sep = document.createElement('i'); sep.className = 'sep'; sep.textContent = '· '; sp.append(sep, 'dia ' + n + ' de 27'); $('data').append(sp); } $('ant').textContent = i.ant + '.'; $('leit').textContent = ''; i.leit.split(' · ').forEach((t, k) => { if (k) $('leit').append(' · '); const sp = document.createElement('span'); sp.textContent = t; $('leit').append(sp); });
     $('cheia').href = './#dia-' + n;
     $('art').style.setProperty('--m', 'url(arte/' + i.art + '.png)');
     $('ler').hidden = false;
     $('aviso').textContent = '';
     if (n !== HOJE) { const b = document.createElement('button'); b.type = 'button'; b.className = 'voltar'; b.textContent = 'Voltar para hoje';
-      b.addEventListener('click', () => { history.pushState(null, '', location.pathname); abreDia(HOJE); });
+      b.addEventListener('click', () => { pular = true; history.pushState(null, '', location.pathname); abreDia(HOJE); });
       $('aviso').append(n > HOJE ? 'Este dia ainda não abriu.' : 'Você está vendo o dia ' + n + '.', b); }
     midia(ep, n); texto(ep, n); calendario(); botaoFeito(); cabeTexto();
     if (pular) { pular = false; $('ant').focus({ preventScroll: true });
-      document.querySelector('.lamina').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+      // Só no layout estreito: no largo a lâmina e o calendário já estão lado a lado.
+      if (vertical()) document.querySelector('.lamina').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
   }
   function abreApresentacao() {
     vista = 'apres';
