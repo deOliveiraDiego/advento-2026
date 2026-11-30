@@ -23,4 +23,17 @@ Página estática (GitHub Pages) que abre no episódio do dia do Guia de Oraçã
 - **Links:** `#dia-N` abre um dia específico (é o link que o botão do WhatsApp manda) e `#apresentacao` abre o episódio de apresentação.
 - **Progresso:** os dias ouvidos ficam no `localStorage` do aparelho, sem login.
 
-Os princípios de design (revenue-centric-design) estão no comentário do `<style>` e no protótipo anotado.
+O sistema visual está no `DESIGN.md`. Os princípios de UX (revenue-centric-design, Krug, Nielsen) estão no protótipo anotado e no PR #1.
+
+## Mudar o visual sem mexer no ar
+
+A `main` vai direto para o ar (é ela que o site da igreja mostra no iframe). Mudança visual segue este caminho:
+
+1. Branch nova e PR para a `main`.
+2. Teste local dentro de um iframe igual ao do Wix: `python3 -m http.server 48731 --bind 127.0.0.1` e abra `http://127.0.0.1:48731/.previa/wix.html`. Lá estão os dois tamanhos que o site usa: 280×1507 no celular e 980×941 no computador. A página precisa caber sem barra de rolagem interna, porque ninguém da equipe consegue mudar essa altura no Wix.
+3. Prévia pública em https://deoliveiradiego.github.io/advento-2026-previa/ (repo `advento-2026-previa`, remote `previa`). Ela leva um `.nojekyll` que a `main` não tem, para servir também `/.previa/wix.html`, e não leva as notas de design de `.impeccable/`:
+   ```bash
+   git switch -c previa-tmp && touch .nojekyll && git rm -rq --cached .impeccable && git add .nojekyll && git commit -m "chore: prévia"
+   git push previa previa-tmp:main --force && git switch -f - && git branch -D previa-tmp
+   ```
+4. Merge do PR só depois do ok do Diego.
