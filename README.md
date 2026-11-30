@@ -34,6 +34,6 @@ A `main` vai direto para o ar (é ela que o site da igreja mostra no iframe). Mu
 3. Prévia pública em https://deoliveiradiego.github.io/advento-2026-previa/ (repo `advento-2026-previa`, remote `previa`). Ela leva um `.nojekyll` que a `main` não tem, para servir também `/.previa/wix.html`, e não leva as notas de design de `.impeccable/`:
    ```bash
    git switch -c previa-tmp && touch .nojekyll && git rm -rq --cached .impeccable && git add .nojekyll && git commit -m "chore: prévia"
-   git push previa previa-tmp:main --force && git switch - && git branch -D previa-tmp
+   git push previa previa-tmp:main --force && git switch -f - && git branch -D previa-tmp
    ```
 4. Merge do PR só depois do ok do Diego.
