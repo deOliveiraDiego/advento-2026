@@ -24,3 +24,12 @@ Página estática (GitHub Pages) que abre no episódio do dia do Guia de Oraçã
 - **Progresso:** os dias ouvidos ficam no `localStorage` do aparelho, sem login.
 
 Os princípios de design (revenue-centric-design) estão no comentário do `<style>` e no protótipo anotado.
+
+## Mudar o visual sem mexer no ar
+
+A `main` vai direto para o ar (é ela que o site da igreja mostra no iframe). Mudança visual segue este caminho:
+
+1. Branch nova e PR para a `main`.
+2. Teste local dentro de um iframe igual ao do Wix: `python3 -m http.server 48731 --bind 127.0.0.1` e abra `http://127.0.0.1:48731/.previa/wix.html`. Lá estão os dois tamanhos que o site usa: 280×1507 no celular e 980×941 no computador. A página precisa caber sem barra de rolagem interna, porque ninguém da equipe consegue mudar essa altura no Wix.
+3. Prévia pública: `git push previa <branch>:main --force` publica em https://deoliveiradiego.github.io/advento-2026-previa/ (e `/.previa/wix.html` lá também).
+4. Merge do PR só depois do ok do Diego.

@@ -4,124 +4,201 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#3F3B8C">
 <title>Advento 2026 · Guia de Oração da IPALPHA</title>
 <meta name="description" content="A liturgia do dia do Guia de Oração do Advento 2026 da IPALPHA Educação, em vídeo, áudio e texto.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' fill='%23FCBE05'%3Eα%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%233F3B8C' d='M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z'/%3E%3C/svg%3E">
+<script>try{if(self!==top)document.documentElement.classList.add('embed')}catch(e){document.documentElement.classList.add('embed')}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;1,500&family=Instrument+Serif:ital@0;1&family=Libre+Caslon+Condensed:wght@700&display=swap" rel="stylesheet">
 <style>
-/* Página diária do Advento 2026: abre no dia de hoje, mostra o caminho dos 27 dias.
-   Identidade: brand book IPALPHA ©26 + revistas da IPALPHA Educação (preto, marfim, amarelo; violeta só de acento).
-   Princípios: revenue-centric-design (default no dia de hoje; caminho visível no primeiro quadro contra o "falso fundo";
-   progresso no aparelho, sem login; celebração no fim do episódio; uma escolha por vez). */
-:root{color-scheme:dark;--bg:#000;--ink:#FFFCE6;--off:#EEEEEA;--mute:#A9A8A0;--line:#393939;--yel:#FCBE05;--vio:#3F3B8C;--pes:#FAD5A6}
+:root{color-scheme:light;
+  --papel:#FFFFFF;--tinta:#281A39;--tinta2:#584C6E;--vio:#3F3B8C;--vio-luz:#4D49A3;--vio-tit:#4A45A0;
+  --pes:#FAD5A6;--creme:#FFFCE6;--lav:#C9C8E1;--lav-claro:#EFEEF7;--fio:#DDDCEC;
+  --raio:18px}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;font-weight:500;margin:0;overflow-x:clip}
-.pagina{max-width:640px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));padding-bottom:max(28px,env(safe-area-inset-bottom,0px))}
-@media(min-width:900px){.pagina{max-width:980px}.corpo{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:start}}
-.topo{display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 18px) 0 14px;border-bottom:1px solid var(--line)}
-.marca{font:700 15px/1 "Plus Jakarta Sans";letter-spacing:.06em;color:var(--ink);text-decoration:none}
-.marca b{color:var(--yel);font-size:21px;margin-right:6px}
-.cont{font:700 11px/1 "Inter Tight",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
-.cont strong{color:var(--yel)}
-.rot{font:700 11px/1.35 "Inter Tight",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--yel);margin:0 0 10px}
-.dia{padding-top:20px}
-.titulo{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:14px;align-items:end}
-h1{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(44px,9vw,64px);line-height:.95;margin:0}
-.leit{color:var(--off);font-size:15px;margin:10px 0 0}
-.art{aspect-ratio:1;background:var(--ink);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
-.midia{margin-top:20px;border-radius:14px;overflow:hidden;background:#111;position:relative}
-.midia.v{height:min(46svh,560px)}
+html{-webkit-text-size-adjust:100%;background:var(--papel)}
+body{background:var(--papel);color:var(--tinta);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;font-weight:500;margin:0;overflow-x:clip}
+::selection{background:var(--pes);color:var(--tinta)}
+a{color:var(--vio-tit)}
+:focus-visible{outline:2px solid var(--vio);outline-offset:3px;border-radius:6px}
+.lamina :focus-visible{outline-color:var(--pes)}
+
+.pagina{max-width:1040px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) max(28px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.embed .pagina{padding:0 0 16px}
+
+/* Assinatura: só fora do site da igreja, que já tem o próprio cabeçalho */
+.topo{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 16px) 0 14px}
+.embed .topo{display:none}
+.assin{display:flex;align-items:baseline;gap:8px;color:var(--vio);text-decoration:none}
+.assin b{font:700 26px/1 "Libre Caslon Condensed",Georgia,serif;letter-spacing:.02em}
+.assin i{font:italic 400 21px/1 "Instrument Serif",Georgia,serif;color:var(--vio-tit)}
+.igreja{font:600 11px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--tinta2)}
+
+/* Lâmina violeta, como as aberturas de seção do guia */
+.lamina{position:relative;background:radial-gradient(120% 70% at 50% 18%,var(--vio-luz),var(--vio) 62%);color:var(--creme);border-radius:var(--raio);padding:22px 20px 20px;overflow:hidden}
+.cab{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
+.quando span,.leit span{white-space:nowrap}
+.voltar{font:inherit;font-weight:600;color:var(--vio-tit);background:none;border:0;padding:0;margin-left:6px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cheia{display:none;font-size:14px;font-weight:600;margin:0 0 6px}
+.embed .cheia{display:inline-block}
+.embed.lendo .rodape{display:none}
+@media(max-width:759px){.embed.lendo .caminho{display:none}}
+h1{font:600 clamp(40px,11vw,64px)/.98 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin:0;text-wrap:balance}
+.quando{font-weight:600;font-size:14px;letter-spacing:.02em;color:var(--pes);margin:12px 0 0}
+.leit{font-size:15px;color:var(--creme);margin:2px 0 0;opacity:.92}
+.art{aspect-ratio:1;background:var(--pes);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.cab .art{width:clamp(56px,18vw,88px)}
+.midia{margin-top:18px;border-radius:12px;overflow:hidden;background:#211E52;position:relative}
+.midia.v{aspect-ratio:9/16;max-height:min(68svh,640px);margin-inline:auto}
+.embed .midia.v{max-height:none}
 .midia.h{aspect-ratio:16/9}
-.midia.a{aspect-ratio:16/9}
-.midia video{width:100%;height:100%;object-fit:contain;display:block;background:#000}
-.midia audio{position:absolute;left:14px;right:14px;bottom:14px;width:calc(100% - 28px)}
-.capa{position:absolute;inset:0;display:grid;place-items:center}
-.capa .art{width:42%;opacity:.55}
-.capa p{position:absolute;bottom:18px;left:16px;right:16px;text-align:center;color:var(--mute);margin:0}
-.dur{color:var(--mute);font-size:13px;margin:0 0 0 auto}
-.modos{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
-.btn,.ler summary{font:600 14px/1 "Plus Jakarta Sans",sans-serif;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--off);padding:12px 16px;cursor:pointer;min-height:44px}
-.btn[aria-pressed=true]{background:var(--yel);color:#000;border-color:var(--yel)}
-.btn:focus-visible,.ler summary:focus-visible,.trilha button:focus-visible{outline:2px solid var(--yel);outline-offset:3px}
-.ler{margin-top:14px}
-.ler summary{list-style:none;display:inline-flex;align-items:center}
+.midia.a{background:transparent;border-radius:0;overflow:visible}
+.midia video{width:100%;height:100%;object-fit:contain;display:block;background:#211E52}
+.midia audio{display:block;width:100%;margin-top:14px}
+.capa{display:grid;place-items:center;gap:14px;padding:22px 10px 6px;text-align:center}
+.midia.v .capa,.midia.h .capa{position:absolute;inset:0;padding:20px}
+.capa .art{width:min(46%,200px)}
+.capa p{margin:0;color:var(--pes);font-size:15px}
+
+/* Ações logo abaixo da lâmina */
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:14px}
+.troca{display:inline-flex;padding:3px;border:1.5px solid var(--vio);border-radius:999px}
+.troca button{font:600 14px/1 "Plus Jakarta Sans",sans-serif;border:0;border-radius:999px;background:transparent;color:var(--vio);padding:0 16px;min-height:40px;cursor:pointer}
+.troca button[aria-pressed=true]{background:var(--vio);color:var(--creme)}
+.troca button[aria-pressed=false]:hover{background:var(--lav-claro)}
+.dur{color:var(--tinta2);font-size:13.5px;margin:0;font-variant-numeric:tabular-nums}
+.feito{display:inline-flex;align-items:center;gap:8px;margin-left:auto;font:600 14px/1 "Plus Jakarta Sans",sans-serif;color:var(--vio);background:transparent;border:1.5px solid var(--lav);border-radius:999px;padding:0 16px;min-height:46px;cursor:pointer}
+.feito svg{width:16px;height:16px;flex:none}
+.feito:hover{border-color:var(--vio)}
+.feito[aria-pressed=true]{background:var(--lav-claro);border-color:var(--lav)}
+.feito[hidden]{display:none}
+
+.ler{margin-top:12px;border-top:1px solid var(--fio);border-bottom:1px solid var(--fio)}
+.ler summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;cursor:pointer;font-weight:600;color:var(--vio-tit)}
 .ler summary::-webkit-details-marker{display:none}
-.ler summary::after{content:"+";margin-left:10px;color:var(--yel)}
-.ler[open] summary::after{content:"−"}
-.texto{margin-top:16px;font-family:"Instrument Serif",Georgia,serif;font-size:22px;line-height:1.42;color:var(--off)}
-.texto h3{font:700 11px/1.3 "Inter Tight",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--yel);margin:22px 0 8px}
-.texto sup{font:700 10px "Inter Tight",sans-serif;color:var(--mute);margin-right:4px}
+.ler summary svg{width:18px;height:18px;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.ler[open] summary svg{transform:rotate(45deg)}
+.texto{padding:2px 0 20px;font:400 21px/1.45 "Instrument Serif",Georgia,serif;color:var(--tinta);max-width:62ch}
+.embed .texto{overflow:auto;padding-right:10px;scrollbar-width:thin;scrollbar-color:var(--lav) transparent}
+.texto h3{font:600 15px/1.3 "Plus Jakarta Sans",sans-serif;letter-spacing:-.01em;color:var(--vio-tit);margin:18px 0 6px}
+.texto h3:first-child{margin-top:4px}
+.texto sup{font:600 10px "Plus Jakarta Sans",sans-serif;color:var(--vio-tit);margin-right:3px;vertical-align:.5em}
 .texto p{margin:0}
-.caminho{padding-top:20px}
-@media(min-width:900px){.caminho{padding-top:24px;position:sticky;top:20px}}
-.trilha{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px}
-.trilha button{aspect-ratio:1;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--mute);font:600 12px/1 "Plus Jakarta Sans",sans-serif;cursor:pointer;padding:0}
-.trilha button.ouvido{background:var(--ink);border-color:var(--ink);color:#000}
-.trilha button.hoje{border-color:var(--yel);color:var(--yel);box-shadow:0 0 0 3px rgba(252,190,5,.22)}
-.trilha button.hoje.ouvido{background:var(--yel);color:#000}
-.trilha button.futuro{opacity:.42;cursor:default}
-.trilha button.natal{border-style:dashed}
-.trilha button[aria-current=true]{outline:2px solid var(--off);outline-offset:2px}
-.legenda{display:flex;justify-content:space-between;color:var(--mute);font-size:12.5px;margin-top:10px}
-.aviso{min-height:24px;font-size:15px;color:var(--pes);margin:14px 0 0}
-.extra{display:flex;flex-direction:column;gap:2px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
-.extra a{color:var(--off);font-size:15px;text-decoration:underline;text-underline-offset:3px;padding:9px 0;width:fit-content}
-.rodape{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
-.rodape p{margin:0 0 6px}
-@media(prefers-reduced-motion:no-preference){.trilha button.acaba{animation:pulso .9s ease-out}}
-@keyframes pulso{0%{transform:scale(.7)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+
+/* O caminho até o Natal: calendário pela semana, como a liturgia do guia */
+.caminho{margin-top:26px}
+h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:var(--vio-tit);margin:0}
+.periodo{color:var(--tinta2);font-size:14px;margin:4px 0 14px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:380px}
+.cal .sem{font:600 11px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.08em;color:var(--tinta2);text-align:center;padding:4px 0 6px;text-decoration:none}
+.cal button{position:relative;aspect-ratio:1;border:0;border-radius:50%;background:transparent;color:var(--tinta);font:600 15px/1 "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;cursor:pointer;padding:0;display:grid;place-items:center}
+.cal button:hover{background:var(--lav-claro)}
+.cal button.futuro{color:#736A8C}
+.cal button.ouvido{background:var(--vio);color:var(--creme)}
+.cal button.hoje{box-shadow:inset 0 0 0 2px var(--vio)}
+.cal button.hoje.ouvido{box-shadow:inset 0 0 0 2px var(--vio),0 0 0 3px var(--pes)}
+.cal button[aria-current=true]::after{content:"";position:absolute;left:50%;bottom:3px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:currentColor}
+.cal button .estrela{position:absolute;top:9%;left:50%;width:9px;height:9px;margin-left:-4.5px;color:var(--vio)}
+.cal button.ouvido .estrela{color:var(--pes)}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:13px;color:var(--tinta2)}
+.legenda span{display:inline-flex;align-items:center;gap:6px}
+.legenda i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.legenda .l-f{background:var(--vio)}
+.legenda .l-h{box-shadow:inset 0 0 0 2px var(--vio)}
+.aviso{min-height:22px;font-size:15px;font-weight:600;color:var(--vio-tit);margin:12px 0 0}
+.aviso:empty{min-height:0;margin:0}
+.extra{display:flex;flex-direction:column;margin-top:14px}
+.extra a{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;text-decoration:none;padding:10px 0;width:fit-content}
+.extra a span{text-decoration:underline;text-decoration-color:var(--lav);text-decoration-thickness:1.5px;text-underline-offset:4px}
+.extra a:hover span{text-decoration-color:currentColor}
+.extra svg{width:18px;height:18px;flex:none}
+
+.rodape{margin-top:26px;padding-top:14px;border-top:1px solid var(--fio);color:var(--tinta2);font-size:12.5px;line-height:1.5}
+.rodape p{margin:0 0 4px}
+
+@media(min-width:760px){
+  .corpo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:start}
+  .caminho{margin-top:4px}
+  .lamina{padding:26px 26px 24px}
+  h1{font-size:clamp(44px,5.4vw,60px)}
+  .cal button{font-size:15px}
+}
+@media(max-width:340px){
+  .cab .art{display:none}
+  .lamina{border-radius:14px;padding:18px 14px 14px}
+  h1{font-size:38px}
+  .acoes{gap:8px}
+  .troca button{padding:0 13px}
+  .feito{margin-left:0}
+  .cal{gap:2px}
+  .cal button{font-size:13px}
+  .texto{font-size:19px}
+}
+@media(prefers-reduced-motion:no-preference){.cal button.acaba{animation:enche .7s cubic-bezier(.16,1,.3,1)}}
+@keyframes enche{0%{transform:scale(.55);background:var(--pes)}100%{transform:scale(1)}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5L19.5 7"/></symbol>
+  <symbol id="i-circ" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-env" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 8.5v7l6-3.5z"/></symbol>
+</svg>
 <div class="pagina">
   <header class="topo">
-    <a class="marca" href="#" id="inicio"><b>α</b>Advento 2026</a>
-    <span class="cont" id="cont"></span>
+    <a class="assin" href="#" id="inicio"><b>ADVENTO</b><i>guia de oração</i></a>
+    <span class="igreja">IPALPHA</span>
   </header>
 
   <main class="corpo">
     <section aria-labelledby="ant">
-      <div class="dia">
-        <p class="rot" id="data"></p>
-        <div class="titulo">
+      <div class="lamina">
+        <div class="cab">
           <div>
             <h1 id="ant"></h1>
+            <p class="quando" id="data"></p>
             <p class="leit" id="leit"></p>
           </div>
           <div class="art" id="art" role="img" aria-label="Ilustração da antífona do dia"></div>
         </div>
+        <div class="midia v" id="midia"></div>
       </div>
-      <div class="midia v" id="midia"></div>
-      <div class="modos" role="group" aria-label="Como você quer orar hoje">
-        <button class="btn" type="button" id="m-video" aria-pressed="true">Vídeo</button>
-        <button class="btn" type="button" id="m-audio" aria-pressed="false">Só áudio</button>
+      <div class="acoes">
+        <div class="troca" role="group" aria-label="Como você quer orar hoje">
+          <button type="button" id="m-video" aria-pressed="true">Vídeo</button>
+          <button type="button" id="m-audio" aria-pressed="false">Só áudio</button>
+        </div>
         <p class="dur" id="dur"></p>
+        <button type="button" class="feito" id="feito" aria-pressed="false"><svg><use href="#i-circ"/></svg><span>Marcar como feito</span></button>
       </div>
       <details class="ler" id="ler">
-        <summary>Ler o texto do dia</summary>
+        <summary>Ler o texto bíblico do dia <svg aria-hidden="true"><use href="#i-mais"/></svg></summary>
+        <a class="cheia" id="cheia" href="./" target="_blank" rel="noopener">Abrir em tela cheia</a>
         <div class="texto" id="texto"></div>
       </details>
     </section>
 
     <aside class="caminho" aria-labelledby="t-caminho">
-      <p class="rot" id="t-caminho">O caminho até o Natal</p>
-      <div class="trilha" id="trilha" role="group" aria-label="Os 27 dias do Advento"></div>
-      <div class="legenda"><span>29 nov</span><span>25 dez · Natal</span></div>
+      <h2 id="t-caminho">Até o Natal</h2>
+      <p class="periodo">29 de novembro a 25 de dezembro</p>
+      <div class="cal" id="cal" role="group" aria-label="Os 27 dias do Advento"></div>
+      <div class="legenda" aria-hidden="true"><span><i class="l-h"></i>hoje</span><span><i class="l-f"></i>feito</span></div>
       <p class="aviso" id="aviso" aria-live="polite"></p>
       <div class="extra">
-        <a id="mandar" href="#">Mandar para alguém no WhatsApp</a>
-        <a id="como" href="#apresentacao">Como funciona o guia</a>
+        <a id="mandar" href="#"><svg aria-hidden="true"><use href="#i-env"/></svg><span>Mandar este dia no WhatsApp</span></a>
+        <a id="como" href="#apresentacao"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Como funciona o guia</span></a>
       </div>
     </aside>
   </main>
 
   <footer class="rodape">
     <p>Guia de Oração do Advento 2026, IPALPHA Educação (adaptação do <em>Advent Prayer Guide</em> da Redeemer Lincoln Square). Escrituras na Almeida Revista e Atualizada. Trilha: Projeto Sola, IPB.</p>
-    <p>O progresso fica salvo só neste aparelho.</p>
+    <p>Os dias feitos ficam salvos só neste aparelho.</p>
   </footer>
 </div>
 
@@ -133,6 +210,7 @@ h1{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
     'Salmo 84 · Lucas 2.41-52','Salmo 29 · Lucas 3.1-22','Salmo 91 · Lucas 4.1-13','Salmo 40.1-10 · Lucas 4.14-30','Salmo 107.23-30 · Lucas 5.1-11','Salmo 30 · Lucas 7.11-17','Salmo 97 · Lucas 9.28-36',
     'Salmo 90 · Mateus 24.1-14','Salmo 50 · Mateus 24.29-44','Salmo 23 · 1 Tessalonicenses 4.13-18','Salmo 102.25-29 · 2 Pedro 3.8-14','Salmo 150 · Mateus 25.1-13; Apocalipse 21.1-7','Salmo 98 · Colossenses 1.15-23'];
   const SEM = ['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+  const SEM_CURTA = [['D','Domingo'],['S','Segunda'],['T','Terça'],['Q','Quarta'],['Q','Quinta'],['S','Sexta'],['S','Sábado']];
   const MES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
   const $ = id => document.getElementById(id);
   const data = n => new Date(2026, 10, 28 + n);
@@ -148,30 +226,32 @@ h1{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
   let ouvidos = new Set();
   try { ouvidos = new Set(JSON.parse(localStorage.getItem('advento26-ouvidos') || '[]')); } catch (e) {}
   const salva = () => { try { localStorage.setItem('advento26-ouvidos', JSON.stringify([...ouvidos])); } catch (e) {} };
-  const vertical = () => matchMedia('(orientation: portrait), (max-width: 700px)').matches;
+  const vertical = () => matchMedia('(max-width: 759px)').matches;
+  const icone = (id, cls) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); if (cls) s.setAttribute('class', cls); s.setAttribute('aria-hidden', 'true');
+    const u = document.createElementNS('http://www.w3.org/2000/svg', 'use'); u.setAttribute('href', '#' + id); s.append(u); return s; };
+  const arte = nome => { const a = document.createElement('div'); a.className = 'art'; a.style.setProperty('--m', 'url(arte/' + nome + '.png)'); return a; };
 
   function midia(fonte, nDia) {
     const box = $('midia'); box.textContent = '';
     box.className = 'midia ' + (modo === 'audio' ? 'a' : vertical() ? 'v' : 'h');
     if (!fonte) {
       const i = info(nDia); const c = document.createElement('div'); c.className = 'capa';
-      const a = document.createElement('div'); a.className = 'art'; a.style.setProperty('--m', 'url(arte/' + i.art + '.png)');
       const p = document.createElement('p');
-      p.textContent = nDia > HOJE ? 'Abre em ' + i.d.getDate() + '/' + (i.d.getMonth() + 1) : 'O episódio deste dia sai pela manhã.';
-      c.append(a, p); box.append(c); $('dur').textContent = ''; return;
+      p.textContent = nDia > HOJE ? 'Este dia abre em ' + i.d.getDate() + '/' + (i.d.getMonth() + 1) + '.' : 'O episódio deste dia sai pela manhã.';
+      c.append(arte(i.art), p); box.append(c); $('dur').textContent = ''; return;
     }
     let el;
     if (modo === 'audio') {
-      const c = document.createElement('div'); c.className = 'capa';
-      const a = document.createElement('div'); a.className = 'art'; a.style.setProperty('--m', 'url(arte/' + (nDia ? info(nDia).art : 'velas') + '.png)');
-      c.append(a); box.append(c);
+      const c = document.createElement('div'); c.className = 'capa'; c.append(arte(nDia ? info(nDia).art : 'velas')); box.append(c);
       el = document.createElement('audio'); el.src = fonte.audio;
     } else {
       el = document.createElement('video'); el.src = vertical() ? fonte.vertical : fonte.horizontal; el.playsInline = true;
       el.poster = el.src.replace(/(vertical|horizontal)\.mp4$/, 'poster-$1.jpg');
     }
     el.controls = true; el.preload = 'metadata';
-    el.addEventListener('ended', () => { if (nDia) conclui(nDia); });
+    // Conta como feito aos 90%: quem para nos últimos segundos da bênção também concluiu.
+    let marcou = false;
+    el.addEventListener('timeupdate', () => { if (!marcou && nDia && el.duration && el.currentTime / el.duration > .9) { marcou = true; if (!ouvidos.has(nDia)) conclui(nDia); } });
     box.append(el);
     $('dur').textContent = fonte.duracao || '';
   }
@@ -185,20 +265,29 @@ h1{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
       box.append(h, p);
     });
   }
-  function conclui(n) {
-    ouvidos.add(n); salva(); trilha(n);
-    const prox = n < 27 ? info(n + 1) : null;
-    $('aviso').textContent = 'Dia ' + n + ' completo.' + (prox ? ' Amanhã, ' + prox.ant + '.' : ' Feliz Natal!');
+  function botaoFeito() {
+    const b = $('feito'), n = atual, feito = ouvidos.has(n);
+    b.hidden = vista !== 'dia' || n > HOJE;
+    b.setAttribute('aria-pressed', String(feito));
+    b.querySelector('use').setAttribute('href', feito ? '#i-check' : '#i-circ');
+    b.querySelector('span').textContent = feito ? 'Dia feito' : 'Marcar como feito';
   }
-  function trilha(anima) {
-    const box = $('trilha'); box.textContent = '';
+  function conclui(n) {
+    ouvidos.add(n); salva(); calendario(n); botaoFeito();
+    const prox = n < 27 ? info(n + 1) : null;
+    $('aviso').textContent = 'Dia ' + n + ' feito.' + (prox ? ' Amanhã, ' + prox.ant + '.' : ' Feliz Natal!');
+  }
+  function calendario(anima) {
+    const box = $('cal'); box.textContent = '';
+    SEM_CURTA.forEach(([l, t]) => { const a = document.createElement('abbr'); a.className = 'sem'; a.title = t; a.textContent = l; box.append(a); });
     for (let n = 1; n <= 27; n++) {
-      const b = document.createElement('button'); b.type = 'button'; b.textContent = n; const i = info(n);
-      b.setAttribute('aria-label', 'Dia ' + n + ', ' + i.rot + ', ' + i.ant + (ouvidos.has(n) ? ', ouvido' : n > HOJE ? ', ainda não abriu' : ''));
+      const b = document.createElement('button'); b.type = 'button'; const i = info(n);
+      b.textContent = i.d.getDate();
+      b.setAttribute('aria-label', i.rot + ', dia ' + n + ' de 27, ' + i.ant + (ouvidos.has(n) ? ', feito' : n > HOJE ? ', ainda não abriu' : '') + (n === HOJE ? ', hoje' : ''));
       if (ouvidos.has(n)) b.classList.add('ouvido');
       if (n === HOJE) b.classList.add('hoje');
       if (n > HOJE) b.classList.add('futuro');
-      if (n === 27) b.classList.add('natal');
+      if (n === 27) b.append(icone('i-estrela', 'estrela'));
       if (vista === 'dia' && n === atual) b.setAttribute('aria-current', 'true');
       if (n === anima) b.classList.add('acaba');
       b.addEventListener('click', () => { location.hash = 'dia-' + n; });
@@ -207,18 +296,21 @@ h1{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
   }
   function abreDia(n) {
     vista = 'dia'; atual = n; const i = info(n), ep = EP[n];
-    $('cont').innerHTML = ''; const s = document.createElement('strong'); s.textContent = n; $('cont').append('Dia ', s, ' de 27');
-    $('data').textContent = i.rot; $('ant').textContent = i.ant; $('leit').textContent = i.leit;
+    $('data').textContent = i.rot + ' · '; { const sp = document.createElement('span'); sp.textContent = 'dia ' + n + ' de 27'; $('data').append(sp); } $('ant').textContent = i.ant + '.'; $('leit').textContent = ''; i.leit.split(' · ').forEach((t, k) => { if (k) $('leit').append(' · '); const sp = document.createElement('span'); sp.textContent = t; $('leit').append(sp); });
+    $('cheia').href = './#dia-' + n;
     $('art').style.setProperty('--m', 'url(arte/' + i.art + '.png)');
     $('ler').hidden = false;
-    $('aviso').textContent = n > HOJE ? 'Este dia abre em ' + i.d.getDate() + '/' + (i.d.getMonth() + 1) + '. Hoje é o dia ' + HOJE + '.' : '';
-    midia(ep, n); texto(ep, n); trilha();
+    $('aviso').textContent = '';
+    if (n !== HOJE) { const b = document.createElement('button'); b.type = 'button'; b.className = 'voltar'; b.textContent = 'Voltar para hoje';
+      b.addEventListener('click', () => { history.pushState(null, '', location.pathname); abreDia(HOJE); });
+      $('aviso').append(n > HOJE ? 'Este dia ainda não abriu.' : 'Você está vendo o dia ' + n + '.', b); }
+    midia(ep, n); texto(ep, n); calendario(); botaoFeito(); cabeTexto();
   }
   function abreApresentacao() {
-    vista = 'apres'; $('cont').textContent = 'Apresentação';
-    $('data').textContent = 'Como funciona'; $('ant').textContent = 'O Guia de Oração do Advento'; $('leit').textContent = 'O guia, a liturgia diária e como acompanhar os 27 dias.';
+    vista = 'apres';
+    $('data').textContent = 'Como funciona'; $('ant').textContent = 'O Guia de Oração do Advento.'; $('leit').textContent = 'O guia, a liturgia diária e como acompanhar os 27 dias.';
     $('art').style.setProperty('--m', 'url(arte/velas.png)'); $('ler').hidden = true; $('aviso').textContent = '';
-    midia(APRES, 0); trilha();
+    midia(APRES, 0); calendario(); botaoFeito();
   }
   function rota() {
     const h = location.hash.slice(1);
@@ -228,17 +320,35 @@ h1{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
     abreDia(n);
   }
   ['video', 'audio'].forEach(m => $('m-' + m).addEventListener('click', () => {
+    if (modo === m) return;
     modo = m; $('m-video').setAttribute('aria-pressed', String(m === 'video')); $('m-audio').setAttribute('aria-pressed', String(m === 'audio'));
     vista === 'apres' ? midia(APRES, 0) : midia(EP[atual], atual);
   }));
+  $('feito').addEventListener('click', () => {
+    if (ouvidos.has(atual)) { ouvidos.delete(atual); salva(); calendario(); botaoFeito(); $('aviso').textContent = ''; }
+    else conclui(atual);
+  });
   $('inicio').addEventListener('click', e => { e.preventDefault(); history.pushState(null, '', location.pathname); abreDia(HOJE); });
   $('mandar').addEventListener('click', e => {
     e.preventDefault();
     const n = vista === 'dia' ? atual : HOJE, i = info(n);
-    const url = location.origin + location.pathname + '#dia-' + n;
+    const url = 'https://deoliveiradiego.github.io/advento-2026/#dia-' + n;
     const msg = 'Advento, dia ' + n + ': ' + i.ant + ' (' + i.leit + '). ' + url;
-    location.href = 'https://wa.me/?text=' + encodeURIComponent(msg);
+    window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
+  let largura = vertical();
+  addEventListener('resize', () => { if (vertical() !== largura) { largura = vertical(); vista === 'apres' ? midia(APRES, 0) : midia(EP[atual], atual); } });
+  // No iframe do site da igreja a altura é fixa: o texto rola dentro do espaço que sobra.
+  const embed = document.documentElement.classList.contains('embed');
+  function cabeTexto() {
+    const t = $('texto'); document.documentElement.classList.toggle('lendo', embed && $('ler').open);
+    if (!embed || !$('ler').open) { t.style.maxHeight = ''; return; }
+    t.style.maxHeight = '0px';
+    const livre = innerHeight - document.querySelector('.pagina').getBoundingClientRect().height - 12;
+    t.style.maxHeight = Math.max(180, livre) + 'px';
+  }
+  $('ler').addEventListener('toggle', cabeTexto);
+  addEventListener('resize', cabeTexto);
   addEventListener('hashchange', rota);
   fetch('episodios.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     d.episodios.forEach(e => { EP[e.dia] = e; }); APRES = d.apresentacao; rota();
