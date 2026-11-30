@@ -26,7 +26,7 @@ a{color:var(--vio-tit)}
 .lamina :focus-visible{outline-color:var(--pes)}
 
 .pagina{max-width:1040px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) max(28px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
-.embed .pagina{padding:0 0 16px}
+.embed .pagina{padding:4px 4px 16px}
 
 /* Assinatura: só fora do site da igreja, que já tem o próprio cabeçalho */
 .topo{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 16px) 0 14px}
@@ -45,9 +45,10 @@ a{color:var(--vio-tit)}
 .embed .cheia{display:inline-block}
 .embed.lendo .rodape{display:none}
 @media(max-width:759px){.embed.lendo .caminho{display:none}}
+h1:focus{outline:none}
 h1{font:600 clamp(40px,11vw,64px)/.98 "Plus Jakarta Sans",sans-serif;letter-spacing:-.04em;margin:0;text-wrap:balance}
 .quando{font-weight:600;font-size:14px;letter-spacing:.02em;color:var(--pes);margin:12px 0 0}
-.leit{font-size:15px;color:var(--creme);margin:2px 0 0;opacity:.92}
+.leit{font-size:15px;color:var(--pes);margin:2px 0 0}
 .art{aspect-ratio:1;background:var(--pes);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
 .cab .art{width:clamp(56px,18vw,88px)}
 .midia{margin-top:18px;border-radius:12px;overflow:hidden;background:#211E52;position:relative}
@@ -57,10 +58,15 @@ h1{font:600 clamp(40px,11vw,64px)/.98 "Plus Jakarta Sans",sans-serif;letter-spac
 .midia.a{background:transparent;border-radius:0;overflow:visible}
 .midia video{width:100%;height:100%;object-fit:contain;display:block;background:#211E52}
 .midia audio{display:block;width:100%;margin-top:14px}
-.capa{display:grid;place-items:center;gap:14px;padding:22px 10px 6px;text-align:center}
+.capa{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:22px 10px 6px;text-align:center}
+.midia.h .capa .art{width:auto;height:52%;max-width:none}
 .midia.v .capa,.midia.h .capa{position:absolute;inset:0;padding:20px}
 .capa .art{width:min(46%,200px)}
 .capa p{margin:0;color:var(--pes);font-size:15px}
+.tocar{display:inline-flex;align-items:center;gap:12px;font:600 17px/1 "Plus Jakarta Sans",sans-serif;color:var(--vio);background:var(--pes);border:0;border-radius:999px;padding:0 24px 0 8px;min-height:60px;cursor:pointer;box-shadow:0 6px 18px rgba(20,16,60,.35)}
+.tocar svg{width:44px;height:44px;flex:none}
+.tocar:hover{background:#FFE2BD}
+.tocar small{font:500 14px/1 "Plus Jakarta Sans",sans-serif;opacity:.8}
 
 /* Ações logo abaixo da lâmina */
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:14px}
@@ -118,6 +124,7 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
 .rodape{margin-top:26px;padding-top:14px;border-top:1px solid var(--fio);color:var(--tinta2);font-size:12.5px;line-height:1.5}
 .rodape p{margin:0 0 4px}
 
+@media(max-width:759px){.feito{margin-left:0}}
 @media(min-width:760px){
   .corpo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:start}
   .caminho{margin-top:4px}
@@ -147,6 +154,7 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
   <symbol id="i-circ" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
   <symbol id="i-mais" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-env" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="i-tocar" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#3F3B8C"/><path fill="#FAD5A6" d="M18 14.5v15l12-7.5z"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 8.5v7l6-3.5z"/></symbol>
 </svg>
 <div class="pagina">
@@ -160,7 +168,7 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
       <div class="lamina">
         <div class="cab">
           <div>
-            <h1 id="ant"></h1>
+            <h1 id="ant" tabindex="-1"></h1>
             <p class="quando" id="data"></p>
             <p class="leit" id="leit"></p>
           </div>
@@ -222,7 +230,7 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
   const agora = new Date(); const hojeData = new Date(agora.getFullYear(), agora.getMonth(), agora.getDate());
   let HOJE = Math.round((hojeData - new Date(2026, 10, 29)) / 86400000) + 1;
   HOJE = Math.max(1, Math.min(27, HOJE));
-  let EP = {}, APRES = null, atual = HOJE, modo = 'video', vista = 'dia';
+  let pular = false, EP = {}, APRES = null, atual = HOJE, modo = 'video', vista = 'dia';
   let ouvidos = new Set();
   try { ouvidos = new Set(JSON.parse(localStorage.getItem('advento26-ouvidos') || '[]')); } catch (e) {}
   const salva = () => { try { localStorage.setItem('advento26-ouvidos', JSON.stringify([...ouvidos])); } catch (e) {} };
@@ -245,15 +253,27 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
       const c = document.createElement('div'); c.className = 'capa'; c.append(arte(nDia ? info(nDia).art : 'velas')); box.append(c);
       el = document.createElement('audio'); el.src = fonte.audio;
     } else {
-      el = document.createElement('video'); el.src = vertical() ? fonte.vertical : fonte.horizontal; el.playsInline = true;
-      el.poster = el.src.replace(/(vertical|horizontal)\.mp4$/, 'poster-$1.jpg');
+      // Antes do play: a ilustração do dia sobre o violeta e um play grande. O vídeo só entra ao tocar.
+      const c = document.createElement('div'); c.className = 'capa';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'tocar';
+      const min = /^(\d+)/.exec(fonte.duracao || '');
+      b.append(icone('i-tocar'), 'Assistir'); if (min) { const sm = document.createElement('small'); sm.textContent = min[1] + ' min'; b.append(sm); }
+      b.addEventListener('click', () => {
+        const v = document.createElement('video'); v.src = vertical() ? fonte.vertical : fonte.horizontal; v.playsInline = true;
+        prepara(v, nDia); box.textContent = ''; box.append(v); v.play().catch(() => {});
+      });
+      c.append(arte(nDia ? info(nDia).art : 'velas'), b); box.append(c);
+      $('dur').textContent = ''; return;
     }
+    prepara(el, nDia);
+    box.append(el);
+    { const m = /^(\d+)/.exec(fonte.duracao || ''); $('dur').textContent = m ? m[1] + ' min' : ''; }
+  }
+  function prepara(el, nDia) {
     el.controls = true; el.preload = 'metadata';
     // Conta como feito aos 90%: quem para nos últimos segundos da bênção também concluiu.
     let marcou = false;
     el.addEventListener('timeupdate', () => { if (!marcou && nDia && el.duration && el.currentTime / el.duration > .9) { marcou = true; if (!ouvidos.has(nDia)) conclui(nDia); } });
-    box.append(el);
-    $('dur').textContent = fonte.duracao || '';
   }
   function texto(ep, nDia) {
     const box = $('texto'); box.textContent = '';
@@ -290,13 +310,13 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
       if (n === 27) b.append(icone('i-estrela', 'estrela'));
       if (vista === 'dia' && n === atual) b.setAttribute('aria-current', 'true');
       if (n === anima) b.classList.add('acaba');
-      b.addEventListener('click', () => { location.hash = 'dia-' + n; });
+      b.addEventListener('click', () => { pular = true; if (location.hash === '#dia-' + n) abreDia(n); else location.hash = 'dia-' + n; });
       box.append(b);
     }
   }
   function abreDia(n) {
     vista = 'dia'; atual = n; const i = info(n), ep = EP[n];
-    $('data').textContent = i.rot + ' · '; { const sp = document.createElement('span'); sp.textContent = 'dia ' + n + ' de 27'; $('data').append(sp); } $('ant').textContent = i.ant + '.'; $('leit').textContent = ''; i.leit.split(' · ').forEach((t, k) => { if (k) $('leit').append(' · '); const sp = document.createElement('span'); sp.textContent = t; $('leit').append(sp); });
+    $('data').textContent = i.rot + ' '; { const sp = document.createElement('span'); sp.textContent = '· dia ' + n + ' de 27'; $('data').append(sp); } $('ant').textContent = i.ant + '.'; $('leit').textContent = ''; i.leit.split(' · ').forEach((t, k) => { if (k) $('leit').append(' · '); const sp = document.createElement('span'); sp.textContent = t; $('leit').append(sp); });
     $('cheia').href = './#dia-' + n;
     $('art').style.setProperty('--m', 'url(arte/' + i.art + '.png)');
     $('ler').hidden = false;
@@ -305,6 +325,8 @@ h2{font:600 26px/1.1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:
       b.addEventListener('click', () => { history.pushState(null, '', location.pathname); abreDia(HOJE); });
       $('aviso').append(n > HOJE ? 'Este dia ainda não abriu.' : 'Você está vendo o dia ' + n + '.', b); }
     midia(ep, n); texto(ep, n); calendario(); botaoFeito(); cabeTexto();
+    if (pular) { pular = false; $('ant').focus({ preventScroll: true });
+      document.querySelector('.lamina').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
   }
   function abreApresentacao() {
     vista = 'apres';

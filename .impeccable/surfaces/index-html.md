@@ -20,6 +20,6 @@ STORY: a pessoa vê o nome do dia e as leituras, toca o vídeo ou o áudio, lê 
 
 FIRST VIEWPORT: celular: lâmina violeta de ponta a ponta com "Adonai." grande em creme, data e leituras logo abaixo em pêssego, ilustração do dia no canto, e o vídeo vertical dentro da lâmina; logo abaixo, a troca Vídeo/Só áudio. Computador: lâmina à esquerda (título + vídeo 16:9), calendário semanal à direita (D S T Q Q S S, datas reais, Natal com estrela). Ação principal: o play do vídeo.
 
-FORM: seed: none (pinned) — "Claro, casado com o site" + "fundo creme ou branco, violeta da capa do guia" (resposta do Diego, 30/11/2026).
+FORM: seed: none (pinned) — mundo: "Claro, casado com o site" + "fundo creme ou branco, violeta da capa do guia" (resposta do Diego, 30/11/2026). Experiência: a página diária existente, que o Diego já tinha definido ("abrir direto no dia de hoje", "mostrar o caminho dos 27 dias no primeiro quadro", "marcar os dias ouvidos no aparelho, sem login", "uma escolha por vez: Vídeo ou Só áudio, e o texto recolhido" — nota Advento 2026), mais a restrição "só temos o que temos" para o iframe fixo de 280×1507 e 980×941. Antes do play, a capa (ilustração do dia + play pêssego) substitui o pôster preto e a arte do canto, que some abaixo de 340px.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
