@@ -4,11 +4,11 @@ Página estática (GitHub Pages) que abre no episódio do dia do Guia de Oraçã
 
 ## Publicar o dia (2 min)
 
-1. Suba os três arquivos do dia, com as cópias leves de `innova-ops/podcast/audios-do-dia/`:
+1. Suba os três arquivos do dia, com as cópias leves de `Brain/Diego/Podcast/.podcast/audios-do-dia/`:
    ```bash
    set -a; . ~/.claude/secrets/deoliveiratech.env; set +a
    export AWS_ACCESS_KEY_ID=$R2_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY=$R2_SECRET_ACCESS_KEY AWS_DEFAULT_REGION=auto
-   D=2026-12-01; A=~/Documentos/projects/innova-ops/podcast/audios-do-dia
+   D=2026-12-01; A=~/Documentos/projects/Brain/Diego/Podcast/.podcast/audios-do-dia
    aws s3 cp $A/advento-$D.mp3 s3://advento-2026/$D/audio.mp3 --endpoint-url $R2_ENDPOINT --content-type audio/mpeg
    aws s3 cp $A/advento-$D-vertical.mp4 s3://advento-2026/$D/vertical.mp4 --endpoint-url $R2_ENDPOINT --content-type video/mp4
    aws s3 cp $A/advento-$D-video.mp4 s3://advento-2026/$D/horizontal.mp4 --endpoint-url $R2_ENDPOINT --content-type video/mp4
