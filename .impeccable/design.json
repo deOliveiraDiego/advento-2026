@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T17:30:33+00:00",
+  "title": "Design System: Advento 2026 · página diária",
+  "extensions": {
+    "colorMeta": {
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Berinjela",
+        "canonical": "oklch(25.2% 0.059 303.3)",
+        "tonalRamp": [
+          "#0E0717",
+          "#292035",
+          "#473C57",
+          "#685A7B",
+          "#897B9E",
+          "#AB9EBE",
+          "#CEC3DF",
+          "#F3EAFF"
+        ]
+      },
+      "tinta-suave": {
+        "role": "neutral",
+        "displayName": "Berinjela Suave",
+        "canonical": "oklch(44.2% 0.057 300.3)",
+        "tonalRamp": [
+          "#0D0816",
+          "#282135",
+          "#463C57",
+          "#665A7B",
+          "#877B9E",
+          "#A99FBE",
+          "#CDC4DF",
+          "#F1EAFF"
+        ]
+      },
+      "violeta-guia": {
+        "role": "primary",
+        "displayName": "Violeta do Guia",
+        "canonical": "oklch(40.4% 0.130 281.0)",
+        "tonalRamp": [
+          "#090328",
+          "#1F1C4F",
+          "#3A3878",
+          "#5656A4",
+          "#7678CA",
+          "#999DE6",
+          "#BEC3FF",
+          "#E5EAFF"
+        ]
+      },
+      "violeta-luz": {
+        "role": "primary",
+        "displayName": "Violeta Luz",
+        "canonical": "oklch(45.9% 0.141 281.3)",
+        "tonalRamp": [
+          "#09022B",
+          "#1F1B52",
+          "#3A377C",
+          "#5655A9",
+          "#7677CF",
+          "#999CEB",
+          "#BEC2FF",
+          "#E5E9FF"
+        ]
+      },
+      "violeta-titulo": {
+        "role": "primary",
+        "displayName": "Violeta de Título",
+        "canonical": "oklch(44.7% 0.143 281.4)",
+        "tonalRamp": [
+          "#09022B",
+          "#1F1A52",
+          "#3A367D",
+          "#5654AA",
+          "#7676D0",
+          "#999CEC",
+          "#BEC2FF",
+          "#E5E9FF"
+        ]
+      },
+      "violeta-noite": {
+        "role": "primary",
+        "displayName": "Violeta Noite",
+        "canonical": "oklch(27.3% 0.092 281.0)",
+        "tonalRamp": [
+          "#080720",
+          "#202043",
+          "#3B3C69",
+          "#595B91",
+          "#797CB5",
+          "#9CA0D3",
+          "#C1C5F2",
+          "#E8EBFF"
+        ]
+      },
+      "pessego": {
+        "role": "secondary",
+        "displayName": "Pêssego do Traço",
+        "canonical": "oklch(89.3% 0.074 73.3)",
+        "tonalRamp": [
+          "#150800",
+          "#342104",
+          "#553D1B",
+          "#795B32",
+          "#9C7C53",
+          "#BCA07C",
+          "#DEC5A5",
+          "#FFEBD1"
+        ]
+      },
+      "pessego-claro": {
+        "role": "secondary",
+        "displayName": "Pêssego Claro",
+        "canonical": "oklch(92.7% 0.058 73.7)",
+        "tonalRamp": [
+          "#130900",
+          "#31220D",
+          "#513E25",
+          "#745D3E",
+          "#967E5E",
+          "#B7A185",
+          "#D9C6AD",
+          "#FCECD7"
+        ]
+      },
+      "creme": {
+        "role": "secondary",
+        "displayName": "Creme de Título",
+        "canonical": "oklch(98.8% 0.029 100.6)",
+        "tonalRamp": [
+          "#0D0B04",
+          "#27251A",
+          "#454334",
+          "#646250",
+          "#868371",
+          "#A8A695",
+          "#CCCABB",
+          "#F1EFE3"
+        ]
+      },
+      "lavanda": {
+        "role": "neutral",
+        "displayName": "Lavanda",
+        "canonical": "oklch(84.1% 0.035 287.5)",
+        "tonalRamp": [
+          "#0B0A13",
+          "#242330",
+          "#414050",
+          "#605F73",
+          "#818095",
+          "#A3A3B6",
+          "#C8C7D8",
+          "#EDEDFB"
+        ]
+      },
+      "lavanda-clara": {
+        "role": "neutral",
+        "displayName": "Lavanda Clara",
+        "canonical": "oklch(95.2% 0.012 291.3)",
+        "tonalRamp": [
+          "#0B0B0E",
+          "#252429",
+          "#424147",
+          "#616067",
+          "#828189",
+          "#A5A4AB",
+          "#C9C8CE",
+          "#EEEEF3"
+        ]
+      },
+      "fio": {
+        "role": "neutral",
+        "displayName": "Fio",
+        "canonical": "oklch(90.0% 0.022 288.8)",
+        "tonalRamp": [
+          "#0B0A10",
+          "#25242C",
+          "#41414B",
+          "#60606C",
+          "#81818E",
+          "#A4A3B0",
+          "#C8C8D3",
+          "#EEEDF6"
+        ]
+      },
+      "futuro": {
+        "role": "neutral",
+        "displayName": "Dia Futuro",
+        "canonical": "oklch(54.5% 0.053 296.7)",
+        "tonalRamp": [
+          "#0C0816",
+          "#272135",
+          "#443D57",
+          "#645C7B",
+          "#857C9D",
+          "#A7A0BE",
+          "#CBC5DF",
+          "#F0EBFF"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Título do dia",
+        "purpose": "Nome da antífona na lâmina, em creme, com ponto final."
+      },
+      "headline": {
+        "displayName": "Título de seção",
+        "purpose": "Seções no papel, em Violeta de Título."
+      },
+      "title": {
+        "displayName": "Referência",
+        "purpose": "Referência de cada leitura dentro do texto bíblico."
+      },
+      "body": {
+        "displayName": "Corpo",
+        "purpose": "Texto corrido e metadados."
+      },
+      "scripture": {
+        "displayName": "Escrituras",
+        "purpose": "Texto bíblico integral, até 62ch."
+      },
+      "label": {
+        "displayName": "Rótulo",
+        "purpose": "Botões, opções e a data na lâmina."
+      },
+      "signature": {
+        "displayName": "Assinatura",
+        "purpose": "Só a palavra ADVENTO no topo, fora do iframe."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sombra-play",
+        "value": "0 6px 18px rgba(20,16,60,.35)",
+        "purpose": "Só o botão de tocar, que sai da lâmina como gesto principal."
+      },
+      {
+        "name": "anel-hoje",
+        "value": "inset 0 0 0 2px #3F3B8C",
+        "purpose": "Anel do dia de hoje no calendário (contorno de estado, não elevação)."
+      },
+      {
+        "name": "anel-hoje-feito",
+        "value": "inset 0 0 0 2px #3F3B8C, 0 0 0 3px #FAD5A6",
+        "purpose": "Hoje já feito: anel violeta interno e pêssego externo."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-saida",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Curva única da página."
+      },
+      {
+        "name": "abre-texto",
+        "value": "transform .25s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Sinal de mais gira 45° ao abrir o texto bíblico."
+      },
+      {
+        "name": "enche-dia",
+        "value": "enche .7s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Dia recém-feito cresce de 55% a 100% passando por pêssego; só sem redução de movimento."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compacto",
+        "value": "340px",
+        "purpose": "Abaixo: some a ilustração do canto, lâmina 14px, título 38px."
+      },
+      {
+        "name": "duas-colunas",
+        "value": "760px",
+        "purpose": "A partir daqui: lâmina à esquerda, calendário à direita (1,3 : 1, vão 36px)."
+      },
+      {
+        "name": "iframe-celular",
+        "value": "280x1507"
+      },
+      {
+        "name": "iframe-computador",
+        "value": "980x941"
+      }
+    ],
+    "assets": [
+      {
+        "path": "arte/*.png",
+        "provenance": "Ilustrações em traço do Guia de Oração do Advento 2026 em PDF (IPALPHA Educação), usadas como máscara CSS tingida de pêssego."
+      },
+      {
+        "path": "vídeos, áudios e pôsteres",
+        "provenance": "Cloudflare R2, produzidos pela rotina do podcast; não saem deste repositório."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Lâmina do dia",
+      "kind": "card",
+      "refersTo": "lamina",
+      "description": "Campo violeta único da tela: título do dia em creme, data e leituras em pêssego.",
+      "html": "<div class=\"ds-lamina\"><h1 class=\"ds-lamina-t\">Adonai.</h1><p class=\"ds-lamina-d\">Segunda, 30 de novembro · dia 2 de 27</p><p class=\"ds-lamina-l\">Salmo 27.1-6 · Isaías 9.2-7</p></div>",
+      "css": ".ds-lamina{background:radial-gradient(120% 70% at 50% 18%,#4D49A3,#3F3B8C 62%);color:#FFFCE6;border-radius:18px;padding:22px 20px 20px;font-family:'Plus Jakarta Sans',sans-serif}.ds-lamina-t{font:600 52px/.98 'Plus Jakarta Sans',sans-serif;letter-spacing:-.04em;margin:0}.ds-lamina-d{font-weight:600;font-size:14px;letter-spacing:.02em;color:#FAD5A6;margin:12px 0 0}.ds-lamina-l{font-size:15px;color:#FAD5A6;margin:2px 0 0}"
+    },
+    {
+      "name": "Botão de tocar",
+      "kind": "button",
+      "refersTo": "button-tocar",
+      "description": "Ação principal da página, sobre a lâmina: pílula pêssego com disco violeta.",
+      "html": "<div style=\"background:#3F3B8C;padding:24px;border-radius:12px\"><button class=\"ds-tocar\"><svg viewBox=\"0 0 44 44\" width=\"44\" height=\"44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"22\" fill=\"#3F3B8C\"/><path fill=\"#FAD5A6\" d=\"M18 14.5v15l12-7.5z\"/></svg>Assistir <small>9 min</small></button></div>",
+      "css": ".ds-tocar{display:inline-flex;align-items:center;gap:12px;font:600 17px/1 'Plus Jakarta Sans',sans-serif;color:#3F3B8C;background:#FAD5A6;border:0;border-radius:999px;padding:0 24px 0 8px;min-height:60px;cursor:pointer;box-shadow:0 6px 18px rgba(20,16,60,.35)}.ds-tocar small{font:500 14px/1 'Plus Jakarta Sans',sans-serif;opacity:.8}.ds-tocar:hover{background:#FFE2BD}.ds-tocar:focus-visible{outline:2px solid #FAD5A6;outline-offset:3px}"
+    },
+    {
+      "name": "Troca Vídeo / Só áudio",
+      "kind": "chip",
+      "refersTo": "troca-opcao",
+      "description": "Controle segmentado em pílula: uma escolha por vez.",
+      "html": "<div class=\"ds-troca\" role=\"group\"><button aria-pressed=\"true\">Vídeo</button><button aria-pressed=\"false\">Só áudio</button></div>",
+      "css": ".ds-troca{display:inline-flex;padding:3px;border:1.5px solid #3F3B8C;border-radius:999px}.ds-troca button{font:600 14px/1 'Plus Jakarta Sans',sans-serif;border:0;border-radius:999px;background:transparent;color:#3F3B8C;padding:0 16px;min-height:40px;cursor:pointer}.ds-troca button[aria-pressed=true]{background:#3F3B8C;color:#FFFCE6}.ds-troca button[aria-pressed=false]:hover{background:#EFEEF7}.ds-troca button:focus-visible{outline:2px solid #3F3B8C;outline-offset:3px}"
+    },
+    {
+      "name": "Marcar como feito",
+      "kind": "button",
+      "refersTo": "button-feito",
+      "description": "Pílula de contorno lavanda que marca o dia no aparelho.",
+      "html": "<button class=\"ds-feito\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>Marcar como feito</button> <button class=\"ds-feito\" aria-pressed=\"true\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M4.5 12.5l5 5L19.5 7\"/></svg>Dia feito</button>",
+      "css": ".ds-feito{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 'Plus Jakarta Sans',sans-serif;color:#3F3B8C;background:transparent;border:1.5px solid #C9C8E1;border-radius:999px;padding:0 16px;min-height:46px;cursor:pointer}.ds-feito:hover{border-color:#3F3B8C}.ds-feito[aria-pressed=true]{background:#EFEEF7;border-color:#C9C8E1}.ds-feito:focus-visible{outline:2px solid #3F3B8C;outline-offset:3px}"
+    },
+    {
+      "name": "Calendário do Advento",
+      "kind": "custom",
+      "refersTo": "cal-dia",
+      "description": "Grade semanal de 7 colunas: hoje com anel, feitos em violeta cheio, futuros esmaecidos, Natal com estrela.",
+      "html": "<div class=\"ds-cal\"><abbr>D</abbr><abbr>S</abbr><abbr>T</abbr><abbr>Q</abbr><abbr>Q</abbr><abbr>S</abbr><abbr>S</abbr><button class=\"f\">29</button><button class=\"f h\">30</button><button class=\"u\">1</button><button class=\"u\">2</button><button class=\"u\">3</button><button class=\"u\">4</button><button class=\"u n\">25<span><svg viewBox=\"0 0 24 24\" width=\"12\" height=\"12\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z\"/></svg></span></button></div>",
+      "css": ".ds-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:380px;font-family:'Plus Jakarta Sans',sans-serif}.ds-cal abbr{font:600 11px/1 'Plus Jakarta Sans',sans-serif;letter-spacing:.08em;color:#584C6E;text-align:center;padding:4px 0 6px;text-decoration:none}.ds-cal button{position:relative;aspect-ratio:1;border:0;border-radius:50%;background:transparent;color:#281A39;font:600 15px/1 'Plus Jakarta Sans',sans-serif;font-variant-numeric:tabular-nums;cursor:pointer;padding:0}.ds-cal button:hover{background:#EFEEF7}.ds-cal button.u{color:#736A8C}.ds-cal button.f{background:#3F3B8C;color:#FFFCE6}.ds-cal button.h{box-shadow:inset 0 0 0 2px #3F3B8C,0 0 0 3px #FAD5A6}.ds-cal button.n span{position:absolute;top:9%;left:50%;margin-left:-6px;color:#3F3B8C;line-height:0}.ds-cal button:focus-visible{outline:2px solid #3F3B8C;outline-offset:3px}"
+    },
+    {
+      "name": "Texto recolhido",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Details entre fios, com o texto bíblico em Instrument Serif.",
+      "html": "<details class=\"ds-ler\" open><summary>Ler o texto bíblico do dia <span aria-hidden=\"true\">+</span></summary><div class=\"ds-texto\"><h3>Salmo 27.1-6</h3><p><sup>1</sup>O SENHOR é a minha luz e a minha salvação; de quem terei medo?</p></div></details>",
+      "css": ".ds-ler{border-top:1px solid #DDDCEC;border-bottom:1px solid #DDDCEC;font-family:'Plus Jakarta Sans',sans-serif}.ds-ler summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:52px;cursor:pointer;font-weight:600;color:#4A45A0}.ds-ler summary span{transition:transform .25s cubic-bezier(.16,1,.3,1);font-size:20px}.ds-ler[open] summary span{transform:rotate(45deg)}.ds-ler summary:focus-visible{outline:2px solid #3F3B8C;outline-offset:3px}.ds-texto{padding:2px 0 20px;font:400 21px/1.45 'Instrument Serif',Georgia,serif;color:#281A39;max-width:62ch}.ds-texto h3{font:600 15px/1.3 'Plus Jakarta Sans',sans-serif;letter-spacing:-.01em;color:#4A45A0;margin:4px 0 6px}.ds-texto p{margin:0}.ds-texto sup{font:600 10px 'Plus Jakarta Sans',sans-serif;color:#4A45A0;margin-right:3px}"
+    },
+    {
+      "name": "Link extra",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Ação secundária no papel: ícone de traço e sublinhado lavanda.",
+      "html": "<a class=\"ds-extra\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M21 3L10 14M21 3l-7 18-4-7-7-4z\"/></svg><span>Mandar este dia no WhatsApp</span></a>",
+      "css": ".ds-extra{display:inline-flex;align-items:center;gap:10px;font:600 15px 'Plus Jakarta Sans',sans-serif;color:#4A45A0;text-decoration:none;padding:10px 0}.ds-extra span{text-decoration:underline;text-decoration-color:#C9C8E1;text-decoration-thickness:1.5px;text-underline-offset:4px}.ds-extra:hover span{text-decoration-color:currentColor}.ds-extra:focus-visible{outline:2px solid #3F3B8C;outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Assinatura ADVENTO",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Assinatura do topo, só fora do iframe do site da igreja.",
+      "html": "<a class=\"ds-assin\" href=\"#\"><b>ADVENTO</b><i>guia de oração</i></a>",
+      "css": ".ds-assin{display:flex;align-items:baseline;gap:8px;color:#3F3B8C;text-decoration:none}.ds-assin b{font:700 26px/1 'Libre Caslon Condensed',Georgia,serif;letter-spacing:.02em}.ds-assin i{font:italic 400 21px/1 'Instrument Serif',Georgia,serif;color:#4A45A0}.ds-assin:focus-visible{outline:2px solid #3F3B8C;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Folha do Guia",
+    "overview": "A página se comporta como uma folha arrancada do Guia de Oração impresso: papel branco, tinta violeta e berinjela, e uma única lâmina violeta onde mora o dia. Tudo o que não é o dia (ações, texto bíblico, calendário, créditos) fica no papel, em tinta, separado por fios finos de lavanda. A densidade é baixa e a hierarquia é curta: nome do dia, leituras, tocar.\n\nO sistema é claro por padrão e casado com o site branco da igreja. A cor forte vive concentrada na lâmina; fora dela o violeta aparece como tinta (títulos, contornos, dias feitos), nunca como fundo de seção. As ilustrações em traço do próprio guia são a única imagem desenhada da página, tingidas de pêssego sobre o violeta.",
+    "keyCharacteristics": [
+      "Uma lâmina violeta por tela, com brilho radial no alto; o resto é papel branco.",
+      "Pêssego e creme existem só sobre o violeta.",
+      "Título do dia em sans apertada com ponto final (\"Adonai.\").",
+      "Escrituras em serifa de citação, nunca em sans.",
+      "Estrela de quatro pontas como único ornamento e marca do Natal.",
+      "Pílulas e círculos para tudo que se toca; cantos generosos só na lâmina."
+    ],
+    "rules": [
+      {
+        "name": "The Pêssego Só no Violeta Rule",
+        "body": "Pêssego e creme nunca aparecem sobre o papel branco. Se o elemento sai da lâmina, ele vira violeta ou berinjela.",
+        "section": "colors"
+      },
+      {
+        "name": "The Uma Lâmina Rule",
+        "body": "Cada tela tem uma lâmina violeta, a do dia. Calendário, ações e texto ficam no papel.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lavanda Não Fala Sozinha Rule",
+        "body": "Lavanda (1,6:1 sobre o branco) só desenha fios, contornos e hovers. Nenhum estado depende só dela: dia feito é violeta cheio, dia futuro é texto em Dia Futuro.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ponto Final Rule",
+        "body": "O título do dia termina em ponto. É frase declarada, não rótulo.",
+        "section": "typography"
+      },
+      {
+        "name": "The Escritura em Serifa Rule",
+        "body": "Todo texto bíblico vai em Instrument Serif; a sans nunca carrega as Escrituras, e a serifa nunca carrega interface.",
+        "section": "typography"
+      },
+      {
+        "name": "The Caslon Só na Assinatura Rule",
+        "body": "Libre Caslon Condensed aparece uma vez, na assinatura ADVENTO, e some quando a página está dentro do site da igreja, que já tem cabeçalho próprio.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cabe no Iframe Rule",
+        "body": "Toda mudança é testada nos dois tamanhos do iframe; se algo não cabe, sai de cena no modo embutido em vez de criar rolagem.",
+        "section": "layout"
+      },
+      {
+        "name": "The Plano no Papel Rule",
+        "body": "Nada no papel branco tem sombra. Separação no papel se faz com fios de 1px e espaço.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do manter uma única lâmina violeta (raio 18px) com o gradiente radial de Violeta Luz para Violeta do Guia, e todo o resto sobre papel branco.",
+      "Do usar pêssego e creme só sobre violeta; no papel, violeta e berinjela.",
+      "Do terminar o título do dia com ponto final, em Plus Jakarta Sans 600 com -0.04em.",
+      "Do compor as Escrituras em Instrument Serif 21px, até 62ch, com versículos em sans elevada.",
+      "Do desenhar alvos de toque como pílulas ou círculos de pelo menos 40px de altura.",
+      "Do usar a estrela de quatro pontas em SVG como único ornamento.",
+      "Do testar cada mudança nos iframes de 280×1507 e 980×941, sem rolagem interna."
+    ],
+    "donts": [
+      "Don't pôr pêssego ou creme sobre o papel branco.",
+      "Don't abrir uma segunda lâmina violeta ou pintar seções inteiras de violeta fora da do dia.",
+      "Don't voltar ao pôster preto ou ao quadro de player escuro antes do play; a capa é a ilustração do dia sobre o violeta.",
+      "Don't usar Libre Caslon Condensed fora da assinatura ADVENTO.",
+      "Don't pôr sombra em elementos do papel; a Sombra do Play é exclusiva do botão de tocar.",
+      "Don't indicar estado só com lavanda.",
+      "Don't usar rótulos em caixa alta espaçada acima de títulos.",
+      "Don't trazer contagem de \"dias seguidos\" ou outros sinais de sequência para o calendário."
+    ]
+  }
+}

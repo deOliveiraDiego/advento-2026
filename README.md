@@ -23,7 +23,7 @@ Página estática (GitHub Pages) que abre no episódio do dia do Guia de Oraçã
 - **Links:** `#dia-N` abre um dia específico (é o link que o botão do WhatsApp manda) e `#apresentacao` abre o episódio de apresentação.
 - **Progresso:** os dias ouvidos ficam no `localStorage` do aparelho, sem login.
 
-Os princípios de design (revenue-centric-design) estão no comentário do `<style>` e no protótipo anotado.
+O sistema visual está no `DESIGN.md`. Os princípios de UX (revenue-centric-design, Krug, Nielsen) estão no protótipo anotado e no PR #1.
 
 ## Mudar o visual sem mexer no ar
 
