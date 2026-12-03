@@ -374,6 +374,111 @@
      ]
     }
    ]
+  },
+  {
+   "dia": 5,
+   "slug": "2026-12-03",
+   "duracao": "10 min",
+   "audio": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-03/audio.mp3",
+   "vertical": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-03/vertical.mp4",
+   "horizontal": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-03/horizontal.mp4",
+   "textos": [
+    {
+     "titulo": "Salmo 89.1-4,19-29",
+     "versos": [
+      [
+       1,
+       "Cantarei para sempre as tuas misericórdias, ó Senhor; os meus lábios proclamarão a todas as gerações a tua fidelidade."
+      ],
+      [
+       2,
+       "Pois disse eu: a benignidade está fundada para sempre; a tua fidelidade, tu a confirmarás nos céus, dizendo:"
+      ],
+      [
+       3,
+       "Fiz aliança com o meu escolhido e jurei a Davi, meu servo:"
+      ],
+      [
+       4,
+       "Para sempre estabelecerei a tua posteridade e firmarei o teu trono de geração em geração."
+      ],
+      [
+       19,
+       "Outrora, falaste em visão aos teus santos e disseste: A um herói concedi o poder de socorrer; do meio do povo, exaltei um escolhido."
+      ],
+      [
+       20,
+       "Encontrei Davi, meu servo; com o meu santo óleo o ungi."
+      ],
+      [
+       21,
+       "A minha mão será firme com ele, o meu braço o fortalecerá."
+      ],
+      [
+       22,
+       "O inimigo jamais o surpreenderá, nem o há de afligir o filho da perversidade."
+      ],
+      [
+       23,
+       "Esmagarei diante dele os seus adversários e ferirei os que o odeiam."
+      ],
+      [
+       24,
+       "A minha fidelidade e a minha bondade o hão de acompanhar, e em meu nome crescerá o seu poder."
+      ],
+      [
+       25,
+       "Porei a sua mão sobre o mar e a sua direita, sobre os rios."
+      ],
+      [
+       26,
+       "Ele me invocará, dizendo: Tu és meu pai, meu Deus e a rocha da minha salvação."
+      ],
+      [
+       27,
+       "Fá-lo-ei, por isso, meu primogênito, o mais elevado entre os reis da terra."
+      ],
+      [
+       28,
+       "Conservar-lhe-ei para sempre a minha graça e, firme com ele, a minha aliança."
+      ],
+      [
+       29,
+       "Farei durar para sempre a sua descendência; e, o seu trono, como os dias do céu."
+      ]
+     ]
+    },
+    {
+     "titulo": "Jeremias 23.5-6",
+     "versos": [
+      [
+       5,
+       "Eis que vêm dias, diz o Senhor, em que levantarei a Davi um Renovo justo; e, rei que é, reinará, e agirá sabiamente, e executará o juízo e a justiça na terra."
+      ],
+      [
+       6,
+       "Nos seus dias, Judá será salvo, e Israel habitará seguro; será este o seu nome, com que será chamado: Senhor, Justiça Nossa."
+      ]
+     ]
+    },
+    {
+     "titulo": "Jeremias 33.14-16",
+     "versos": [
+      [
+       14,
+       "Eis que vêm dias, diz o Senhor, em que cumprirei a boa palavra que proferi à casa de Israel e à casa de Judá."
+      ],
+      [
+       15,
+       "Naqueles dias e naquele tempo, farei brotar a Davi um Renovo de justiça; ele executará juízo e justiça na terra."
+      ],
+      [
+       16,
+       "Naqueles dias, Judá será salvo e Jerusalém habitará seguramente; ela será chamada Senhor, Justiça Nossa."
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
