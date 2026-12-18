@@ -2264,6 +2264,102 @@
      ]
     }
    ]
+  },
+  {
+   "dia": 20,
+   "slug": "2026-12-18",
+   "duracao": "8 min 49 s",
+   "audio": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-18/audio.mp3",
+   "vertical": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-18/vertical.mp4",
+   "horizontal": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-18/horizontal.mp4",
+   "textos": [
+    {
+     "titulo": "Salmo 30",
+     "versos": [
+      [
+       1,
+       "Eu te exaltarei, ó Senhor, porque tu me livraste e não permitiste que os meus inimigos se regozijassem contra mim."
+      ],
+      [
+       2,
+       "Senhor, meu Deus, clamei a ti por socorro, e tu me saraste."
+      ],
+      [
+       3,
+       "Senhor, da cova fizeste subir a minha alma; preservaste-me a vida para que não descesse à sepultura."
+      ],
+      [
+       4,
+       "Salmodiai ao Senhor, vós que sois seus santos, e dai graças ao seu santo nome."
+      ],
+      [
+       5,
+       "Porque não passa de um momento a sua ira; o seu favor dura a vida inteira. Ao anoitecer, pode vir o choro, mas a alegria vem pela manhã."
+      ],
+      [
+       6,
+       "Quanto a mim, dizia eu na minha prosperidade: jamais serei abalado."
+      ],
+      [
+       7,
+       "Tu, Senhor, por teu favor fizeste permanecer forte a minha montanha; apenas voltaste o rosto, fiquei logo conturbado."
+      ],
+      [
+       8,
+       "Por ti, Senhor, clamei, ao Senhor implorei."
+      ],
+      [
+       9,
+       "Que proveito obterás no meu sangue, quando baixo à cova? Louvar-te-á, porventura, o pó? Declarará ele a tua verdade?"
+      ],
+      [
+       10,
+       "Ouve, Senhor, e tem compaixão de mim; sê tu, Senhor, o meu auxílio."
+      ],
+      [
+       11,
+       "Converteste o meu pranto em folguedos; tiraste o meu pano de saco e me cingiste de alegria,"
+      ],
+      [
+       12,
+       "para que o meu espírito te cante louvores e não se cale. Senhor, Deus meu, graças te darei para sempre."
+      ]
+     ]
+    },
+    {
+     "titulo": "Lucas 7.11-17",
+     "versos": [
+      [
+       11,
+       "Em dia subsequente, dirigia-se Jesus a uma cidade chamada Naim, e iam com ele os seus discípulos e numerosa multidão."
+      ],
+      [
+       12,
+       "Como se aproximasse da porta da cidade, eis que saía o enterro do filho único de uma viúva; e grande multidão da cidade ia com ela."
+      ],
+      [
+       13,
+       "Vendo-a, o Senhor se compadeceu dela e lhe disse: Não chores!"
+      ],
+      [
+       14,
+       "Chegando-se, tocou o esquife e, parando os que o conduziam, disse: Jovem, eu te mando: levanta-te!"
+      ],
+      [
+       15,
+       "Sentou-se o que estivera morto e passou a falar; e Jesus o restituiu a sua mãe."
+      ],
+      [
+       16,
+       "Todos ficaram possuídos de temor e glorificavam a Deus, dizendo: Grande profeta se levantou entre nós; e: Deus visitou o seu povo."
+      ],
+      [
+       17,
+       "Esta notícia a respeito dele divulgou-se por toda a Judeia e por toda a circunvizinhança."
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
