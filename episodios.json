@@ -2784,6 +2784,74 @@
      ]
     }
    ]
+  },
+  {
+   "dia": 24,
+   "slug": "2026-12-22",
+   "duracao": "8 min 17 s",
+   "audio": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-22/audio.mp3",
+   "vertical": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-22/vertical.mp4",
+   "horizontal": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-22/horizontal.mp4",
+   "textos": [
+    {
+     "titulo": "Salmo 23",
+     "versos": [
+      [
+       1,
+       "O Senhor é o meu pastor; nada me faltará."
+      ],
+      [
+       2,
+       "Ele me faz repousar em pastos verdejantes. Leva-me para junto das águas de descanso;"
+      ],
+      [
+       3,
+       "refrigera-me a alma. Guia-me pelas veredas da justiça por amor do seu nome."
+      ],
+      [
+       4,
+       "Ainda que eu ande pelo vale da sombra da morte, não temerei mal nenhum, porque tu estás comigo; o teu bordão e o teu cajado me consolam."
+      ],
+      [
+       5,
+       "Preparas-me uma mesa na presença dos meus adversários, unges-me a cabeça com óleo; o meu cálice transborda."
+      ],
+      [
+       6,
+       "Bondade e misericórdia certamente me seguirão todos os dias da minha vida; e habitarei na Casa do Senhor para todo o sempre."
+      ]
+     ]
+    },
+    {
+     "titulo": "1 Tessalonicenses 4.13-18",
+     "versos": [
+      [
+       13,
+       "Não queremos, porém, irmãos, que sejais ignorantes com respeito aos que dormem, para não vos entristecerdes como os demais, que não têm esperança."
+      ],
+      [
+       14,
+       "Pois, se cremos que Jesus morreu e ressuscitou, assim também Deus, mediante Jesus, trará, em sua companhia, os que dormem."
+      ],
+      [
+       15,
+       "Ora, ainda vos declaramos, por palavra do Senhor, isto: nós, os vivos, os que ficarmos até à vinda do Senhor, de modo algum precederemos os que dormem."
+      ],
+      [
+       16,
+       "Porquanto o Senhor mesmo, dada a sua palavra de ordem, ouvida a voz do arcanjo, e ressoada a trombeta de Deus, descerá dos céus, e os mortos em Cristo ressuscitarão primeiro;"
+      ],
+      [
+       17,
+       "depois, nós, os vivos, os que ficarmos, seremos arrebatados juntamente com eles, entre nuvens, para o encontro do Senhor nos ares, e, assim, estaremos para sempre com o Senhor."
+      ],
+      [
+       18,
+       "Consolai-vos, pois, uns aos outros com estas palavras."
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
