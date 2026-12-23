@@ -2852,6 +2852,70 @@
      ]
     }
    ]
+  },
+  {
+   "dia": 25,
+   "slug": "2026-12-23",
+   "duracao": "8 min 59 s",
+   "audio": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-23/audio.mp3",
+   "vertical": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-23/vertical.mp4",
+   "horizontal": "https://pub-d89ce24c3b7b409aa7af0ed1723f77b4.r2.dev/2026-12-23/horizontal.mp4",
+   "textos": [
+    {
+     "titulo": "Salmo 102.25-28",
+     "versos": [
+      [
+       25,
+       "Em tempos remotos, lançaste os fundamentos da terra; e os céus são obra das tuas mãos."
+      ],
+      [
+       26,
+       "Eles perecerão, mas tu permaneces; todos eles envelhecerão como uma veste, como roupa os mudarás, e serão mudados."
+      ],
+      [
+       27,
+       "Tu, porém, és sempre o mesmo, e os teus anos jamais terão fim."
+      ],
+      [
+       28,
+       "Os filhos dos teus servos habitarão seguros, e diante de ti se estabelecerá a sua descendência."
+      ]
+     ]
+    },
+    {
+     "titulo": "2 Pedro 3.8-14",
+     "versos": [
+      [
+       8,
+       "Há, todavia, uma coisa, amados, que não deveis esquecer: que, para o Senhor, um dia é como mil anos, e mil anos, como um dia."
+      ],
+      [
+       9,
+       "Não retarda o Senhor a sua promessa, como alguns a julgam demorada; pelo contrário, ele é longânimo para convosco, não querendo que nenhum pereça, senão que todos cheguem ao arrependimento."
+      ],
+      [
+       10,
+       "Virá, entretanto, como ladrão, o Dia do Senhor, no qual os céus passarão com estrepitoso estrondo, e os elementos se desfarão abrasados; também a terra e as obras que nela existem serão atingidas."
+      ],
+      [
+       11,
+       "Visto que todas essas coisas hão de ser assim desfeitas, deveis ser tais como os que vivem em santo procedimento e piedade,"
+      ],
+      [
+       12,
+       "esperando e apressando a vinda do Dia de Deus, por causa do qual os céus, incendiados, serão desfeitos, e os elementos abrasados se derreterão."
+      ],
+      [
+       13,
+       "Nós, porém, segundo a sua promessa, esperamos novos céus e nova terra, nos quais habita justiça."
+      ],
+      [
+       14,
+       "Por essa razão, pois, amados, esperando estas coisas, empenhai-vos por serdes achados por ele em paz, sem mácula e irrepreensíveis,"
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
